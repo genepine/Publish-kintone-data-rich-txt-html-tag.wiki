@@ -16,3 +16,11 @@ Publish-kintone-dataでWordPressに出力したKintoneのRich Text form のHTML�
 ```
 ![テキストにBOLD](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-bold.png)
 ---
+
+```vb
+<div><i>イタリック斜体</i></div>
+```
+![イタリック斜体](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-italic.png)
+---
+
+
