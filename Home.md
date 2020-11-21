@@ -25,19 +25,18 @@ Publish-kintone-dataでWordPressに出力したKintoneのRich Text form のHTML�
 
 ```vb
 <div><span>文字色</span></div>
+```
 
 _反映されない_
 
-```
 ![文字色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-color.png)
 ---
 
 ```vb
 <div><span>文字背景色</span></div>
+```
 
 _反映されない_
-
-```
 ![文字背景色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-color-background.png)
 ---
 
