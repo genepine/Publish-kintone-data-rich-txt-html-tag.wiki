@@ -1,4 +1,4 @@
-Publish-kintone-dataでWordPressに出力したKintoneのRich Text form のHTMLタグ解析結果を書いていきます。
+Publish-kintone-dataでWordPressのClassic Editorに出力したKintoneのRich Text form のHTMLタグ解析結果を書いていきます。
 
 これです
 
