@@ -43,10 +43,15 @@ _反映されない_
 
 ```vb
 <div><font size="1">フォントサイズ小さい</font></div>
+<div>普通</div>
+<div><font size="4">フォントサイズやや大きい</font></div>
+<div><font size="6">フォントサイズ大きい</font></div>
 ```
 
 _反映されない CSSが100%になっている それをはずせば反映される_
 
 ![フォントサイズ小さい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-small.png)
+![フォントサイズやや大きい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-midium-large.png)
+![フォントサイズ大きい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-large.png)
 ---
 
