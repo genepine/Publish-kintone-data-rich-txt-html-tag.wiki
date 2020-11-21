@@ -3,3 +3,16 @@ Publish-kintone-dataでWordPressに出力したKintoneのRich Text form のHTML�
 これです
 
 ![](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-Rich-Text-Form.png)
+---
+
+```vb
+<div>普通のテキスト</div>
+```
+![普通のテキスト](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/kintone-text.png)
+---
+
+```vb
+<div><b>テキストにBOLD</b></div>
+```
+![テキストにBOLD](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-bold.png)
+---
