@@ -1,4 +1,6 @@
-Publish-kintone-dataでWordPressのClassic Editorに出力、KintoneのRich Text form が投稿に出力するHTMLタグ解析結果を書いていきます。
+1. KintoneでアプリにRich Text form を設置
+1. Publish-kintone-dataでWordPressのClassic Editorに出力
+1. WordPressの投稿に出力されるHTMLタグの解析結果
 
 **これです**
 
