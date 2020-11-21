@@ -8,7 +8,7 @@ Publish-kintone-dataでWordPressに出力したKintoneのRich Text form のHTML�
 ```vb
 <div>普通のテキスト</div>
 ```
-![普通のテキスト](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/kintone-text.png)
+![普通のテキスト](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-normal-text.png)
 ---
 
 ```vb
