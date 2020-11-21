@@ -68,3 +68,21 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 ![リンク設定](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-link-setting.png)
 ---
 
+```vb
+<div>
+
+<ul>
+
+<li>リスト1</li>
+
+<li>リスト2</li>
+
+<li>リスト3</li>
+
+</ul>
+
+</div>
+```
+![リスト](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-list.png)
+---
+
