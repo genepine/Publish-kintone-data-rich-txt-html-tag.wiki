@@ -41,3 +41,12 @@ _反映されない_
 ![文字背景色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-color-background.png)
 ---
 
+```vb
+<div><font size="1">フォントサイズ小さい</font></div>
+```
+
+_反映されない CSSが100%になっている それをはずせば反映される_
+
+![フォントサイズ小さい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-small.png)
+---
+
