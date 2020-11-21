@@ -58,3 +58,11 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 ![フォントサイズ大きい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-large.png)
 ---
 
+
+```vb
+<div><a href="https://www.motorino.co.jp/" target="_blank" rel="nofollow noopener noreferrer">リンク</a></div>
+```
+
+![リンク](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-link.png)
+---
+
