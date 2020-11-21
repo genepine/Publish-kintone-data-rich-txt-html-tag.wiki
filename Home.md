@@ -64,5 +64,7 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 ```
 
 ![リンク](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-link.png)
+
+![リンク設定](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-link-setting.png)
 ---
 
