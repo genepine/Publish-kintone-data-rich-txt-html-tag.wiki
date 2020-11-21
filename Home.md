@@ -1,5 +1,5 @@
 1. Publish-kintone-dataプラグインをWordPressに設置・設定する。
-1. KintoneでアプリにRich Text form を設置、保存。
+1. KintoneでアプリにRich Text form を設置、内容を記載して保存。
 1. Publish-kintone-dataでWordPressのClassic Editorに出力。
 1. WordPressの投稿に出力されるHTMLタグの解析結果。
 
