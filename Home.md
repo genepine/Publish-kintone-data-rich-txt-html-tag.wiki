@@ -37,6 +37,7 @@ _反映されない_
 ```
 
 _反映されない_
+
 ![文字背景色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-color-background.png)
 ---
 
