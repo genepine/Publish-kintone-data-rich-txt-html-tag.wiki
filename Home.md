@@ -126,5 +126,13 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 <div style="text-align:center">中央揃え</div>
 </div>
 ```
-![左揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-align-center.png)
+![中央揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-align-center.png)
+---
+
+```vb
+<div>
+<div style="text-align:center">右揃え</div>
+</div>
+```
+![右揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-align-right.png)
 ---
