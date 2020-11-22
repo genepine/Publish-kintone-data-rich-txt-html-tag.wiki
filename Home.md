@@ -27,6 +27,12 @@
 ---
 
 ```vb
+<div><u>アンダーライン</u></div>
+```
+![アンダーライン](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-underline.png)
+---
+
+```vb
 <div><span>文字色</span></div>
 ```
 
