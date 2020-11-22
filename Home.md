@@ -131,8 +131,14 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 
 ```vb
 <div>
-<div style="text-align:center">右揃え</div>
+<div style="text-align:right">右揃え</div>
 </div>
 ```
 ![右揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-align-right.png)
+---
+
+```vb
+<div><strike>取り消し線</strike></div>
+```
+![取り消し線](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-strike.png)
 ---
