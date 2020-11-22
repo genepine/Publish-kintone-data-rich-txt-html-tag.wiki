@@ -153,6 +153,6 @@ _背景色のみ 反映されない_
 </div>
 </div>
 ```
-_背景色のみ 反映されない_
+_背景色 文字大のみ 反映されない_
 ![組み合わせ-BOLD-背景色黄-文字大-中央揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-bold-background-color-large-align-center.png)
 ---
