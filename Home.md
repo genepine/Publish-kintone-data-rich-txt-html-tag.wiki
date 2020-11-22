@@ -113,3 +113,18 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 ![インデント右](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-indent-right.png)
 ---
 
+```vb
+<div>
+<div style="text-align:left">左揃え</div>
+</div>
+```
+![左揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-align-left.png)
+---
+
+```vb
+<div>
+<div style="text-align:center">中央揃え</div>
+</div>
+```
+![左揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-align-center.png)
+---
