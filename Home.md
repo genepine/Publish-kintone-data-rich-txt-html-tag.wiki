@@ -105,3 +105,11 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 ![リスト番号](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-list-number.png)
 ---
 
+```vb
+<div>
+<div style="margin-left:40px">インデント右</div>
+</div>
+```
+![インデント右](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-indent-right.png)
+---
+
