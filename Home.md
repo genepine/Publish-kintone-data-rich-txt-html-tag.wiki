@@ -145,3 +145,14 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 _背景色のみ 反映されない_
 ![組み合わせ-アンダーライン-背景色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-underline-background.png)
 ---
+
+```vb
+<div>
+<div style="text-align:center">
+<div><span><font size="6"><b>組み合わせ-BOLD-背景色黄-文字大-中央揃え</b></font></span></div>
+</div>
+</div>
+```
+_背景色のみ 反映されない_
+![組み合わせ-BOLD-背景色黄-文字大-中央揃え](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-bold-background-color-large-align-center.png)
+---
