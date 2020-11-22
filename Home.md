@@ -72,15 +72,10 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 <div>
 
 <ul>
-
 <li>リスト1</li>
-
 <li>リスト2</li>
-
 <li>リスト3</li>
-
 </ul>
-
 </div>
 ```
 ![リスト](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-list.png)
@@ -88,17 +83,11 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 
 ```vb
 <div>
-
 <ol>
-
 <li>リスト番号1</li>
-
 <li>リスト番号2</li>
-
 <li>リスト番号3</li>
-
 </ol>
-
 </div>
 
 ```
@@ -141,4 +130,12 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 <div><strike>取り消し線</strike></div>
 ```
 ![取り消し線](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-strike.png)
+---
+
+
+```vb
+<div><span><u>組み合わせ-アンダーライン-背景色</u></span></div>
+```
+_背景色のみ 反映されない_
+![組み合わせ-アンダーライン-背景色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-underline-background.png)
 ---
