@@ -7,11 +7,15 @@
 
 ![](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-Rich-Text-Form.png)
 ---
+
 **結果**
 
 アンダーライン `<u>`タグ　非推奨要素 [http://www.htmq.com/html/u.shtml](http://www.htmq.com/html/u.shtml)
+
 文字色・背景色　`<span>`タグになるのみで、反映されない
+
 文字の大きさ `<font>`タグ　非推奨要素 [http://www.htmq.com/html/font.shtml](http://www.htmq.com/html/font.shtml)
+
 打ち消し線 `<strike>`タグ　非推奨要素 [http://www.htmq.com/html/strike.shtml](http://www.htmq.com/html/strike.shtml)
 ---
 
