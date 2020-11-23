@@ -90,6 +90,9 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 .p-entry-content font[size="1"]{
 	font-size :80%;
 }
+.p-entry-content font[size="2"]{
+	font-size :100%;
+}
 .p-entry-content font[size="4"]{
 	font-size :120%;
 }
