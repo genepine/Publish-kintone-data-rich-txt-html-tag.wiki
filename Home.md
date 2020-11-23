@@ -59,13 +59,13 @@ _反映されない_
 
 _反映されない CSSが100%になっている それをはずせば反映される_
 
-対策(Katarawaテーマ)
+対策(Katarawaテーマ) CSS
 ```vb
 .p-entry-content font[size="1"]{
 	font-size :80%;
 }
 .p-entry-content font[size="4"]{
-	font-size :150%;
+	font-size :120%;
 }
 .p-entry-content font[size="6"]{
 	font-size :200%;
