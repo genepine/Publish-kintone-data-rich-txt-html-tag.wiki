@@ -77,7 +77,8 @@ _反映されない_
 
 ```vb
 <div><font size="1">フォントサイズ小さい</font></div>
-<div>普通</div>
+<div><font size="2">普通のテキスト</font></div>
+ 文字を選択してから「普通」を選択すると<font size="2">が指定される
 <div><font size="4">フォントサイズやや大きい</font></div>
 <div><font size="6">フォントサイズ大きい</font></div>
 ```
