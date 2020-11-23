@@ -65,7 +65,7 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 	font-size :80%;
 }
 .p-entry-content font[size="4"]{
-	font-size :160%;
+	font-size :150%;
 }
 .p-entry-content font[size="6"]{
 	font-size :200%;
