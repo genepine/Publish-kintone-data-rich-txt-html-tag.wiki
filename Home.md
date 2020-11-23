@@ -93,8 +93,9 @@ _反映されない_
 ---
 
 文字色・背景色　反映されない　について
-Kintoneで保存・承認フローを完了にしても反映されない
-しかしWordPress側のPublish Kintone Data の機能でBulk Updateすると反映される
+
+Kintoneで保存(承認フローを完了に)しても反映されない
+しかしWordPress側の投稿を下書きから公開、またはPublish Kintone Data の機能でBulk Updateすると反映される
 `<div><span style="background-color:rgb( 255 , 0 , 0 )">背景色</span></div>`
 
 ```vb
