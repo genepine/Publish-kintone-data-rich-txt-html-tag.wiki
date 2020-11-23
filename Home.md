@@ -14,8 +14,8 @@
 
 * 文字色・背景色　`<span>`タグになるのみで、反映されない
 ```vb
-Kintoneで保存・承認フローを完了にしても反映されない
-しかしWordPress側のPublish Kintone Data の機能でBulk Updateすると反映される
+Kintoneで保存(承認フローを完了に)しても反映されない
+しかしWordPress側で下書きを公開、Publish Kintone Data の機能でBulk Updateすると反映される
 ```
 * 文字の大きさ `<font>`タグ　非推奨要素 [http://www.htmq.com/html/font.shtml](http://www.htmq.com/html/font.shtml)
 
