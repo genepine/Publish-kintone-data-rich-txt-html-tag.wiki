@@ -17,18 +17,43 @@
 ```vb
 <div><b>テキストにBOLD</b></div>
 ```
+
+対策(Katarawaテーマ) CSS
+```vb
+.p-entry-content b{
+	font-weight:none;
+	font-weight:bold;
+}
+```
+
 ![テキストにBOLD](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-bold.png)
 ---
 
 ```vb
 <div><i>イタリック斜体</i></div>
 ```
+対策(Katarawaテーマ) CSS
+```vb
+.p-entry-content i{
+	font-style:none;
+	font-style:italic;
+}
+```
+
 ![イタリック斜体](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-italic.png)
 ---
 
 ```vb
 <div><u>アンダーライン</u></div>
 ```
+対策(Katarawaテーマ) CSS
+```vb
+.p-entry-content u{
+	text-decoration:none;
+	text-decoration:underline;
+}
+```
+
 ![アンダーライン](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-underline.png)
 ---
 
