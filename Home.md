@@ -100,6 +100,7 @@ _反映されない CSSが100%になっている それをはずせば反映さ�
 ```
 
 ![フォントサイズ小さい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-small.png)
+![フォントサイズ普通](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-normal-text-selected.png)
 ![フォントサイズやや大きい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-midium-large.png)
 ![フォントサイズ大きい](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-size-large.png)
 ---
