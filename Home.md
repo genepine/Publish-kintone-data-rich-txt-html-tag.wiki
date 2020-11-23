@@ -13,7 +13,10 @@
 * アンダーライン `<u>`タグ　非推奨要素 [http://www.htmq.com/html/u.shtml](http://www.htmq.com/html/u.shtml)
 
 * 文字色・背景色　`<span>`タグになるのみで、反映されない
-
+```vb
+Kintoneで保存・承認フローを完了にしても反映されない
+しかしWordPress側のPublish Kintone Data の機能でBulk Updateすると反映される
+```
 * 文字の大きさ `<font>`タグ　非推奨要素 [http://www.htmq.com/html/font.shtml](http://www.htmq.com/html/font.shtml)
 
 * 打ち消し線 `<strike>`タグ　非推奨要素 [http://www.htmq.com/html/strike.shtml](http://www.htmq.com/html/strike.shtml)
@@ -75,6 +78,8 @@
 
 _反映されない_
 
+
+
 ![文字色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-color.png)
 ---
 
@@ -86,6 +91,11 @@ _反映されない_
 
 ![文字背景色](https://github.com/genepine/Publish-kintone-data-rich-txt-html-tag/blob/main/Kintone-text-color-background.png)
 ---
+
+文字色・背景色　反映されない　について
+Kintoneで保存・承認フローを完了にしても反映されない
+しかしWordPress側のPublish Kintone Data の機能でBulk Updateすると反映される
+`<div><span style="background-color:rgb( 255 , 0 , 0 )">背景色</span></div>`
 
 ```vb
 <div><font size="1">フォントサイズ小さい</font></div>
